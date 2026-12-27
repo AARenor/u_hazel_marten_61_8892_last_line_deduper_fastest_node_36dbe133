@@ -41,4 +41,5 @@ const longB = 'a'.repeat(5000) + 'y';
 check(longA + '\n' + longB + '\n' + longA + '\n', longB + '\n' + longA + '\n');
 const many = Array.from({ length: 5000 }, (_, i) => 'k' + i).join('\n') + '\n';
 check(many + many, many);
-console.log('9 regression cases passed');
+check('10\n2\n10\n1\n', '2\n10\n1\n');
+console.log('10 regression cases passed');
